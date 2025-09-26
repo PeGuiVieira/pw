@@ -1,0 +1,47 @@
+*{box-sizing:border-box; }
+html, body {margin:0; padding: 0;}
+img {max-width:100%; display: block;}
+
+:root{ --bg: #0f1420; 
+ --surface: #141b2d; 
+ --border: #2a3248; 
+ --text: #e4e9f0; 
+ --muted: #b0b7c3; 
+ --primary: #1bbf72; 
+ --primary-dark: #0e8f55;
+
+--ff: system-ui, -apple-system, "Segoe UI", Roboto, Ubuntu, sans-serif;
+ --fs: 16px;
+ --lh: 1.6;
+ --radius: 14px;
+ --shadow: 0 8px 30px rgba(0,0,0,.25);
+ --gap: 1rem;
+}
+
+
+body{
+
+    background: var(--bg);
+    color: var(--text);
+    font:400 1rem/var(--lh) var(--ff);
+}
+.container {
+
+    width: min(1000px,92%);
+    margin-inline: auto;
+
+}
+
+.topbar{
+    position: sticky;
+    top: 0;
+    background: rgba(15,20,32,.8);
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid var(--border);
+    z-index: 10;
+}
+.topbar.container{
+    display: flex;
+    align-items: ;
+
+}
